@@ -1,4 +1,4 @@
-# Workshop
+# Ansible
 [![potentiale on NPM](https://img.shields.io/npm/v/jets.svg)](https://www.npmjs.com/package/jets) 
 [![potentiale on Bower](https://img.shields.io/bower/v/jets.svg)](http://bower.io/search/?q=jets)
 [![Build Status](https://api.travis-ci.org/NeXTs/potentiale.svg)](https://travis-ci.org/NeXTs/potentiale)
